@@ -4,11 +4,11 @@
     "mes": 10,
     "mes_nombre": "Octubre",
     "archivo": "2026_10.pdf",
-    "temp_media": 19.3,
-    "temp_max": 36.9,
-    "temp_min": 10.4,
-    "lluvia_total": 5.0,
-    "rafaga_max": 27.4,
-    "fecha_generacion": "2026-11-06 00:11:57"
+    "temp_media": 25.0,
+    "temp_max": 41.9,
+    "temp_min": 14.2,
+    "lluvia_total": 12.6,
+    "rafaga_max": 41.8,
+    "fecha_generacion": "2026-12-16 18:40:37"
   }
 ]
