@@ -1,14 +1,16 @@
 name: Convert Meteorologic Data to CSV and XLSX
 
 on:
-  workflow_dispatch:   # <--- Agrega esta linea
+  workflow_dispatch:
   push:
     paths:
-      - '*.txt'          # Se ejecuta cuando se sube o actualiza un .txt
+      - '*.txt'
   schedule:
-    
-   
     - cron: '0 * * * *'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -17,6 +19,11 @@ jobs:
     steps:
       - name: Checkout del repositorio
         uses: actions/checkout@v3
+
+      - name: Sincronizar con origin/main
+        run: |
+          git fetch origin main
+          git pull --rebase origin main
 
       - name: Configurar Python
         uses: actions/setup-python@v4
