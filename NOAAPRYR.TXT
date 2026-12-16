@@ -1,10 +1,6 @@
                             ANNUAL CLIMATOLOGICAL SUMMARY
 
-<<<<<<< HEAD
 NAME: elgalpon  CITY:    STATE:   
-=======
-NAME: El Galpon  CITY:    STATE:   
->>>>>>> 2076ed25db7234adddff4b9752f3d0d839e5a214
 ELEV:     0 m  LAT:   LONG: 
 
                TEMPERATURE (°C), HEAT BASE 18.3, COOL BASE 18.3
